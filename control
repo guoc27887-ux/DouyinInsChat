@@ -1,0 +1,9 @@
+Package: com.sahil.douyininschat
+Name: 抖音Ins聊天探针
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Description: 抖音私信聊天页结构探针（为 Ins 风格改造摸底）：被动记录聊天页 VC 类名、视图层级与气泡 cell 类清单到沙盒日志，设置页有「Ins 探针：导出日志」一行。不修改任何界面。
+Maintainer: Sahil
+Author: Sahil
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate
